@@ -4,7 +4,7 @@
 
 This repository contains the paper:
 
-📄 **"Optimization of Performance of BICM via Design of Mapping and Demapping for 32APSK and 64APSK over Linear and Nonlinear Channels using Bitwise Mutual Information"**  
+📄 **[Optimization of Performance of BICM via Design of Mapping and Demapping for 32APSK and 64APSK over Linear and Nonlinear Channels using Bitwise Mutual Information](./asms.pdf)**  
 Neal Becker, Hughes Network Systems  
 Presented at IEEE ASMS/SPSC 2025, Barcelona, Spain
 
@@ -98,7 +98,7 @@ This work directly aligns with modern ML-driven PHY development, including:
 
 ## Contents
 
-- `asms.pdf` — Full paper
+- [asms.pdf](./asms.pdf) - Full paper
 
 ---
 
